@@ -1,3 +1,11 @@
+## [2.5.2](https://github.com/mini-app-polis/identity/compare/v2.5.1...v2.5.2) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** bump httpx from 0.28.1 to 0.29.0 in the minor-and-patch group ([e3e5465](https://github.com/mini-app-polis/identity/commit/e3e5465fa22284e0c3ac2b1288d7280885843037))
+* **deps:** patch vulnerable dependencies (filelock) ([5d4cfb5](https://github.com/mini-app-polis/identity/commit/5d4cfb5cb1d560803979a8204cd99035def6dae0))
+
 ## [2.5.1](https://github.com/mini-app-polis/identity/compare/v2.5.0...v2.5.1) (2026-11-08)
 
 

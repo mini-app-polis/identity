@@ -1,3 +1,10 @@
+## [2.5.3](https://github.com/mini-app-polis/identity/compare/v2.5.2...v2.5.3) (2026-12-11)
+
+
+### Bug Fixes
+
+* **release:** publish through the production trusted publisher ([4aafcd8](https://github.com/mini-app-polis/identity/commit/4aafcd8cef55ce8e31f1bdec0371cbedef0f2398))
+
 ## [2.5.2](https://github.com/mini-app-polis/identity/compare/v2.5.1...v2.5.2) (2026-12-07)
 
 

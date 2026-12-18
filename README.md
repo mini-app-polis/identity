@@ -41,6 +41,26 @@ dependencies = [
 from identity import ChainVerifier, Principal, VerifiedSubject
 ```
 
+## Testing a change before it is released
+
+A change here can be used from another repository as soon as it is on this
+repository's `dev`, with no release in between. On the consumer's `dev` only,
+add a source to its `pyproject.toml`, leaving its dependency on
+`miniapppolis-identity` (extras and range) as it is:
+
+```toml
+[tool.uv.sources]
+miniapppolis-identity = { git = "https://github.com/mini-app-polis/identity", branch = "dev" }
+```
+
+Then run `uv lock`, and `uv lock --upgrade-package miniapppolis-identity` to pick up each
+later commit here. When the change is released, remove the entry and run
+`uv lock` again so the consumer is back on PyPI.
+
+The consumer's `main`, and its promote pull request into `main`, refuse a
+`uv.lock` that takes this library from git, so an entry left in stops the
+promotion before an unreleased library reaches production.
+
 ## Scope
 
 | In | Out |
